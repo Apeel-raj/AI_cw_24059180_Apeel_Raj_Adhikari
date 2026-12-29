@@ -9,7 +9,7 @@ This repository contains the two unmodified datasets inside [`database/`](databa
 
 ### 1. Aksharantar — Nepali Transliteration Dataset
 - **File:** `database/aksharantar_nep/aksharantar_nep.zip` (66.9 MB; kept compressed because the unzipped `nep_train.json` is ~387 MB and exceeds GitHub's 100 MB file limit)
-- **Source:** [AI4Bharat / AIKosh Aksharantar](https://huggingface.co/datasets/ai4bharat/Aksharantar) (`https://huggingface.co/datasets/ai4bharat/Aksharantar/resolve/main/nep.zip`)
+- **Source:** [IndiaAI AIKosh — Aksharantar](https://aikosh.indiaai.gov.in/home/datasets/details/aksharantar.html) | [AI4Bharat IndicXlit](https://ai4bharat.iitm.ac.in/areas/model/XLIT/IndicXlit/)
 - **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ### 2. OpenSLR SLR54 — Nepali Text Transcripts
